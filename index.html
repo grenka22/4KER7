@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f2ea">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Подборка серёг в два этапа.">
+  <title>Выбираем серьги</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="wordmark"><span class="mark" aria-hidden="true">✦</span> Подборка серёг</div>
+      <button type="button" class="rules-link" id="show-rules">Правила <span aria-hidden="true">?</span></button>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow" id="stage-label">Этап 1 из 2</p>
+        <h1 id="page-title" tabindex="-1">Какие серьги тебе нравятся?</h1>
+        <p class="intro-description" id="page-description">Ответь «Да» или «Нет» для каждой пары. Оценку и комментарий можно оставить по желанию.</p>
+      </div>
+      <ol class="steps" aria-label="Этапы отбора">
+        <li id="step-review" aria-current="step"><span class="step-number" aria-hidden="true">1</span> Первый отбор</li>
+        <li id="step-final"><span class="step-number" aria-hidden="true">2</span> Финальный выбор</li>
+      </ol>
+    </section>
+
+    <section id="catalog" aria-label="Пары серёг">
+      <div class="catalog-header">
+        <h2 id="catalog-title">Все пары</h2>
+        <span class="item-count" id="catalog-count">12 пар</span>
+      </div>
+      <div class="card-grid" id="card-grid"></div>
+      <p class="empty-state" id="empty-state" hidden>На первом этапе все пары получили «Нет». Можно вернуться к ответам или сохранить итог.</p>
+    </section>
+
+    <section class="result-panel" id="result" aria-label="Сохранённые результаты" hidden>
+      <div class="result-actions">
+        <button type="button" class="button primary" id="copy-results"><span aria-hidden="true">▢</span> Скопировать итог</button>
+        <p class="copy-status" id="copy-status" role="status"></p>
+      </div>
+      <label class="report-label" for="report">Текст для отправки</label>
+      <textarea id="report" class="report" readonly spellcheck="false" rows="12"></textarea>
+      <button type="button" class="button secondary" id="edit-results">← Изменить выбор</button>
+    </section>
+
+    <noscript><p class="empty-state">Включи JavaScript в браузере, чтобы пройти отбор.</p></noscript>
+  </main>
+
+  <footer class="action-bar" id="action-bar" hidden>
+    <div class="container action-inner">
+      <div class="progress-summary">
+        <p id="progress-label"></p>
+        <progress id="progress-bar" aria-labelledby="progress-label" value="0" max="12"></progress>
+        <p class="validation" id="validation" role="alert"></p>
+      </div>
+      <div class="actions">
+        <button type="button" class="button secondary" id="back" hidden><span aria-hidden="true">←</span> Назад</button>
+        <button type="button" class="button primary" id="continue"><span id="continue-label">Следующий этап</span><span id="continue-icon" aria-hidden="true">→</span></button>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="rules-dialog" id="rules" aria-labelledby="rules-title">
+    <div class="dialog-inner">
+      <div class="dialog-top"><span class="mark" aria-hidden="true">✦</span><button type="button" class="close-button" id="close-rules" aria-label="Закрыть правила">×</button></div>
+      <h2 id="rules-title">Как выбирать</h2>
+      <ol class="rule-list">
+        <li><div><strong>Посмотри все 12 пар.</strong><p>Для каждой укажи «Да» или «Нет». Оценку от 1 до 5 и комментарий можно оставить по желанию. Кнопка на фото открывает товар на Ozon.</p></div></li>
+        <li><div><strong>Определи фаворитов.</strong><p>На втором этапе останутся пары с ответом «Да». Можно выбрать одну, несколько или сохранить результаты без финального выбора.</p></div></li>
+        <li><div><strong>Отправь итог.</strong><p>Нажми «Скопировать итог» и пришли текст в личном сообщении.</p></div></li>
+      </ol>
+      <p class="favorite-note"><span aria-hidden="true">♥</span> Так я отметил пары, которые мне особенно понравились.</p>
+      <button type="button" class="button primary rules-confirm" id="accept-rules" autofocus>Понятно <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+
+  <template id="pair-template">
+    <article class="card">
+      <a class="photo-link" target="_blank" rel="noopener noreferrer">
+        <img class="pair-photo" alt="" decoding="async" width="1050" height="1400">
+        <span class="pair-number"></span>
+        <span class="favorite" hidden><span aria-hidden="true">♥</span> Мне особенно понравились</span>
+        <span class="store-link" aria-hidden="true">Открыть на Ozon <span>↗</span></span>
+      </a>
+      <div class="card-body">
+        <h3 class="pair-title"></h3>
+        <fieldset class="verdict">
+          <legend>Нравятся?</legend>
+          <div class="choice-row">
+            <label class="choice yes"><input type="radio" value="yes" required><span><span aria-hidden="true">✓</span> Да</span></label>
+            <label class="choice no"><input type="radio" value="no" required><span><span aria-hidden="true">×</span> Нет</span></label>
+          </div>
+        </fieldset>
+        <div class="rating-row">
+          <span class="optional-label">Оценка</span>
+          <div class="stars" role="group" aria-label="Оценка от 1 до 5">
+            <button type="button" data-score="1" aria-label="1 из 5" aria-pressed="false">☆</button>
+            <button type="button" data-score="2" aria-label="2 из 5" aria-pressed="false">☆</button>
+            <button type="button" data-score="3" aria-label="3 из 5" aria-pressed="false">☆</button>
+            <button type="button" data-score="4" aria-label="4 из 5" aria-pressed="false">☆</button>
+            <button type="button" data-score="5" aria-label="5 из 5" aria-pressed="false">☆</button>
+          </div>
+        </div>
+        <div class="comment-field">
+          <label class="optional-label">Комментарий <span>по желанию</span></label>
+          <textarea class="comment" rows="2" placeholder="Что не понравилось?"></textarea>
+        </div>
+        <label class="final-choice" hidden><input type="checkbox"><span>Выбрать пару</span></label>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
