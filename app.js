@@ -4,71 +4,82 @@
   const pairs = [
     {
       id: 1,
-      title: 'Позолоченные протяжки',
-      url: 'https://www.ozon.ru/product/f-jewelry-sergi-protyazhki-serebro-925-pozolochennye-dlinnye-4437252893/?at=1vGt1YSllyBfVVL1r0Mpxu73IaPdMg5g&is_apparel_size_selected=true&sh=nIMipNaYNg',
+      productId: '2606669391',
+      title: 'Серебряные кольца с камнями',
+      url: 'https://www.ozon.ru/product/sergi-koltsa-zhenskie-serebro-925-s-kamnyami-yuvelirnye-2606669391/?at=1mKu1NhF4MHzFxLi67TmEKKi225l_EuK&is_apparel_size_selected=true&sh=nIMipHh1Ew',
     },
     {
       id: 2,
-      title: 'Серебряные конго с фианитами',
-      url: 'https://www.ozon.ru/product/skazka-natali-romanovoi-sergi-serebro-925-zhenskie-sergi-kongo-s-kamnyami-fianitami-1546707646/?at=1vGt1Q2uA_R8hY0uysLBGv0DM13EllqX&is_apparel_size_selected=true&sh=nIMipJCMsw',
-      favorite: true,
+      productId: '470222695',
+      title: 'Серебряные конго с подвесками',
+      url: 'https://www.ozon.ru/product/sergi-koltsa-serebro-925-zhenskie-kongo-serebryanye-s-podveskami-470222695/?at=1mKu1YVOFO0d8AK_7DNnBJ8t7HaQ8Gm0&is_apparel_size_selected=true&sh=nIMipHh1Ew',
     },
     {
       id: 3,
-      title: 'Круглые серьги с фианитами',
-      url: 'https://www.ozon.ru/product/sergi-koltsa-kruglye-s-fianitami-serebro-925-s-rodiem-zashchelka-3324229660/?at=1vGt1TtLyiwOPTNYBTYyLeeshWyzNr1I&sh=nIMipJCMsw',
+      productId: '1068377282',
+      title: 'Длинные блестящие серьги',
+      url: 'https://www.ozon.ru/product/sergi-zhenskie-blestyashchie-dlinnye-sergi-1068377282/?at=1mKu1ZAQF9eiMerdBikkv3UjRjIZv2Yh&is_apparel_size_selected=true&sh=nIMipHh1Ew',
     },
     {
       id: 4,
-      title: 'Асимметричные серьги-веточки',
-      url: 'https://www.ozon.ru/product/pokrovsky-jewelry-sergi-zhenskie-serebro-925-pozolochennye-kaff-gvozdik-assimetriya-klaymbery-1778195384/?at=1vGt1Ume9vfqUop0PnwKBgOW9jWWwwgK&is_apparel_size_selected=true&sh=nIMipNaYNg',
-      favorite: true,
+      productId: '4783972558',
+      title: 'Кольца с подвесками-сердечками',
+      url: 'https://www.ozon.ru/product/sergi-4783972558/?at=1mKu1WVXZq5Iv4lygo0BsChc6b8UD_t7&is_apparel_size_selected=true&sh=nIMipHh1Ew',
     },
     {
       id: 5,
-      title: 'Серьги с прямоугольными звеньями',
-      url: 'https://www.ozon.ru/product/sergi-zhenskie-dlinnye-serebro-925-tsepi-s-kamnem-fianit-serebryanye-lamponi-932131070/?at=1vGt1RESFF-iQXUPptQmq28SXqL2ZTZy&is_apparel_size_selected=true&sh=nIMipNaYNg',
+      productId: '1639805361',
+      title: 'Серебряные протяжки-цепочки',
+      url: 'https://www.ozon.ru/product/sergi-dlinnye-serebro-925-protyazhki-zhenskie-serebryanye-tsepochki-1639805361/?at=1mKu1Nx8nsedijuFOFhppPzoagB7o3vi&is_apparel_size_selected=true&sh=nIMipHh1Ew',
     },
     {
       id: 6,
-      title: 'Протяжки с клевером',
-      url: 'https://www.ozon.ru/product/sergi-serebro-925-proby-pozolochennye-prodevki-na-tsepochkah-klever-s-fianitami-veronika-2979050159/?at=1vGt1NpkmIkZtd1Oq1BzOsGg9NN-tamR&is_apparel_size_selected=true&sh=nIMipNaYNg',
+      productId: '1380376641',
+      title: 'Длинные протяжки с бабочкой',
+      url: 'https://www.ozon.ru/product/sergi-zhenskie-bizhuteriya-dlinnye-visyachie-protyazhki-s-babochkoy-pod-serebro-1380376641/?at=1mKu1PV5wilAd-p2Ue_FrSqx819Njay3&is_apparel_size_selected=true&sh=nIMipHh1Ew',
     },
     {
       id: 7,
-      title: 'Серьги с фианитом и завитком',
-      url: 'https://www.ozon.ru/product/shishkina-sergi-zhenskie-serebro-925-proby-s-fianitom-pod-brilliant-1587485438/?at=1vGt1YdQRug6wyx9vh4ZYYsiaKwvkvht&sh=nIMipJCMsw',
+      productId: '3745251058',
+      title: 'Круглые конго под серебро',
+      url: 'https://www.ozon.ru/product/sergi-zhenskie-bizhuteriya-koltsa-kruglye-kongo-pod-serebro-3745251058/?at=1mKu1PBVLljemUDfnSxeoqt1sDbgM2JX&is_apparel_size_selected=true&sh=nIMipHh1Ew',
     },
     {
       id: 8,
-      title: 'Серьги SOKOLOV с фианитами',
-      url: 'https://www.ozon.ru/product/sergi-serebro-925-sokolov-s-fianitami-13-mm-1604120737/?at=1vGt1ROXb0WlSv9NhBBpcZol-s5HFNf2&is_apparel_size_selected=true&sh=nIMipJCMsw',
+      productId: '3425453164',
+      title: 'Гвоздики с длинными цепочками',
+      url: 'https://www.ozon.ru/product/sergi-gvozdiki-dlinnye-tsepochki-3425453164/?at=1mKu1Pxhu4GPOgtMA5dxXBw4DLMYGPhY&is_apparel_size_selected=true&sh=nIMipHh1Ew',
     },
     {
       id: 9,
-      title: 'Позолоченные кольца с камнями',
-      url: 'https://www.ozon.ru/product/luchshe-zolota-sergi-3469921211/?at=1vGt1N5oXqApQK7AaXfQ4Vt65vmbJ5QS&is_apparel_size_selected=true&sh=nIMipJCMsw',
+      productId: '5675688500',
+      title: 'Серьги-капли',
+      url: 'https://www.ozon.ru/product/sergi-bizhuteriya-kapli-5675688500/?at=1mKu1PCVuU5iNW3YaNSDsIxqMvD_l-kR&is_apparel_size_selected=true&sh=nIMipHh1Ew',
     },
     {
       id: 10,
-      title: 'Дорожка из пяти камней',
-      url: 'https://www.ozon.ru/product/skazka-natali-romanovoi-sergi-dorozhka-s-kamnem-serebro-925-1618734249/?at=1vGt1-bdQs6squSbfU96PmzLuQ8OESaX&is_apparel_size_selected=true&sh=nIMipFxUSg',
+      productId: '1848977252',
+      title: 'Комплект украшений MARLEX',
+      url: 'https://www.ozon.ru/product/marlex-komplekt-ukrasheniy-iskusstvennyy-kamen-1848977252/?at=1mKu1WJ1-olFK_QIsd8rbJda2ohPoEi2&is_apparel_size_selected=true&sh=nIMipHh1Ew',
     },
     {
       id: 11,
-      title: 'Длинные серьги с цепочками',
-      url: 'https://www.ozon.ru/product/sergi-dlinnye-serebro-925-visyachie-serebryanye-s-kamnyami-fianitami-1631910186/?at=1vGt1VVWbw6dLo0n8uRFPjHFwvWXjU1d&is_apparel_size_selected=true&sh=nIMipJCMsw',
-      favorite: true,
+      productId: '2855479501',
+      title: 'Гвоздики-сердечки под серебро',
+      url: 'https://www.ozon.ru/product/sergi-zhenskie-bizhuteriya-gvozdiki-serdechki-pod-serebro-2855479501/?at=1mKu1Z0nthdb26FG92odwM-7PGDH-yNF&is_apparel_size_selected=true&sh=nIMipHh1Ew',
     },
     {
       id: 12,
-      title: 'Дорожка из трёх камней',
-      url: 'https://www.ozon.ru/product/sergi-serebryanye-zhenskie-dorozhki-s-fianitami-angliyskiy-zamok-serebro-925-proby-618041569/?at=1vGt1TPA-O1uyVirAGzCmSmArCg5tCLs&is_apparel_size_selected=true&sh=nIMipFxUSg',
-      favorite: true,
+      productId: '1572446852',
+      title: 'Серьги с цирконами',
+      url: 'https://www.ozon.ru/product/sergi-zhenskie-bizhuteriya-1572446852/?at=1mKu1TlHUU7MXGNBpMeCgIY-NKudrZrs&is_apparel_size_selected=true&sh=nIMipHh1Ew',
     },
   ];
 
-  const storageKey = `earring-selection:v1:${new URL('.', location.href).pathname}`;
+  const storagePrefix = `earring-selection:v1:${new URL('.', location.href).pathname}:`;
+  const collectionId = pairs.map(({ productId }) => productId).join(',');
+  const previousCollectionId = pairs.map(({ id, productId }) => id === 10 ? '5675688500' : productId).join(',');
+  const storageKey = storagePrefix + collectionId;
   const elements = Object.fromEntries(
     Array.from(document.querySelectorAll('[id]'), (element) => [element.id, element]),
   );
@@ -80,7 +91,14 @@
   function readDraft() {
     let saved = {};
     try {
-      saved = JSON.parse(localStorage.getItem(storageKey)) || {};
+      const currentDraft = localStorage.getItem(storageKey);
+      if (currentDraft !== null) {
+        saved = JSON.parse(currentDraft) || {};
+      } else {
+        // The previous collection had the same earrings in slots 9 and 10.
+        saved = JSON.parse(localStorage.getItem(storagePrefix + previousCollectionId)) || {};
+        delete saved.answers?.[10];
+      }
     } catch {
       // The form still works when browser storage is unavailable.
     }
@@ -133,7 +151,7 @@
     const card = elements['pair-template'].content.firstElementChild.cloneNode(true);
     const photo = card.querySelector('.pair-photo');
     const photoLink = card.querySelector('.photo-link');
-    const photoPath = `./assets/pair-${String(pair.id).padStart(2, '0')}.webp`;
+    const photoPath = `./assets/${pair.productId}.webp`;
     const title = card.querySelector('.pair-title');
     const verdict = card.querySelector('.verdict');
     const rating = card.querySelector('.rating-row');
@@ -357,6 +375,7 @@
     status.textContent = copied ? 'Итог скопирован.' : 'Текст выделен. Скопируй его через меню браузера.';
   });
 
+  elements['favorite-note'].hidden = !pairs.some(({ favorite }) => favorite);
   render();
   if (!state.rulesSeen) rules.showModal();
 })();

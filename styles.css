@@ -85,7 +85,7 @@ h1:focus { outline: none; }
 .card.needs-answer { border-color: var(--wine); box-shadow: 0 0 0 2px var(--blush); }
 .photo-link { position: relative; display: block; width: 100%; aspect-ratio: 3 / 4; overflow: hidden; background: #e8dbce; text-decoration: none; }
 .photo-link:focus-visible { outline-color: white; outline-offset: -5px; }
-.pair-photo { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .24s ease; }
+.pair-photo { display: block; width: 100%; height: 100%; object-fit: contain; transition: transform .24s ease; }
 .photo-link:hover .pair-photo { transform: scale(1.035); }
 .pair-number, .store-link, .favorite { position: absolute; display: inline-flex; align-items: center; justify-content: center; min-height: 32px; border-radius: 6px; }
 .pair-number { top: 12px; left: 12px; padding-inline: 9px; background: var(--surface); color: var(--wine-dark); font-size: .8rem; font-weight: 700; }

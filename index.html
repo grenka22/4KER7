@@ -76,7 +76,7 @@
         <li><div><strong>Определи фаворитов.</strong><p>На втором этапе останутся пары с ответом «Да». Можно выбрать одну, несколько или сохранить результаты без финального выбора.</p></div></li>
         <li><div><strong>Отправь итог.</strong><p>Нажми «Скопировать итог» и пришли текст в личном сообщении.</p></div></li>
       </ol>
-      <p class="favorite-note"><span aria-hidden="true">♥</span> Так я отметил пары, которые мне особенно понравились.</p>
+      <p class="favorite-note" id="favorite-note" hidden><span aria-hidden="true">♥</span> Так я отметил пары, которые мне особенно понравились.</p>
       <button type="button" class="button primary rules-confirm" id="accept-rules" autofocus>Понятно <span aria-hidden="true">→</span></button>
     </div>
   </dialog>
@@ -84,7 +84,7 @@
   <template id="pair-template">
     <article class="card">
       <a class="photo-link" target="_blank" rel="noopener noreferrer">
-        <img class="pair-photo" alt="" decoding="async" width="1050" height="1400">
+        <img class="pair-photo" alt="" decoding="async" width="750" height="1000">
         <span class="pair-number"></span>
         <span class="favorite" hidden><span aria-hidden="true">♥</span> Мне особенно понравились</span>
         <span class="store-link" aria-hidden="true">Открыть на Ozon <span>↗</span></span>
